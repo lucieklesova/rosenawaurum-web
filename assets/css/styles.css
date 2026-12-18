@@ -4622,3 +4622,7 @@ textarea:focus-visible {
     margin: 0 auto;
   }
 }
+
+/* Omezení přijímání zájemců (čekací listina) */
+.planned-litter-focus { margin: 0.75rem 0 1rem; padding: 1rem 1.2rem; border-left: 3px solid var(--color-gold); background: var(--color-gold-light); color: var(--color-text-secondary); line-height: 1.7; }
+.planned-litter-focus strong { display: block; margin-bottom: 0.25rem; color: var(--color-dark); }
